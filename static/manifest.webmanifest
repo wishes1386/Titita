@@ -1,0 +1,15 @@
+{
+  "name": "踢踢塔的異想世界",
+  "short_name": "踢踢塔的異想世界",
+  "description": "完全由著色器繪成的鋼筆與色鉛筆開放世界。",
+  "start_url": "../",
+  "scope": "../",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#e8e2d4",
+  "theme_color": "#e8e2d4",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
